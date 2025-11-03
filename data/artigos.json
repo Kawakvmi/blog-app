@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "introducao-ao-nextjs",
+    "titulo": "Introdução ao Next.js",
+    "autor": "Dereck Kawakami",
+    "data": "2025-11-03",
+    "descricao": "Aprenda o básico sobre Next.js e como criar suas primeiras rotas dinâmicas.",
+    "conteudo": "Next.js é um framework React que oferece renderização híbrida e recursos avançados de SEO. Neste artigo, exploramos os conceitos iniciais e criamos nosso primeiro projeto com App Router."
+  },
+  {
+    "slug": "melhores-praticas-de-seo",
+    "titulo": "Melhores Práticas de SEO em Aplicações Next.js",
+    "autor": "Dereck Kawakami",
+    "data": "2025-11-03",
+    "descricao": "Entenda como otimizar seu site Next.js para os mecanismos de busca.",
+    "conteudo": "O Next.js facilita o SEO dinâmico através da função generateMetadata. Neste artigo, mostramos como definir títulos e descrições únicos para cada rota, melhorando a indexação."
+  }
+]
